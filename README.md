@@ -1,5 +1,5 @@
-# 💫 About Me:
-sibuk
+# 🐧 About Me:
+noob tapi sibuk
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=junnaaa&theme=aura&hide_border=true&include_all_commits=false&count_private=true)<br/>
