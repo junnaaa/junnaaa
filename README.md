@@ -19,7 +19,7 @@ and discovering how 🐧 🐧 behind the 🐧.
 
 nope
 
-### `02` — Tech logo's ;)
+### `02` — Tech logos ;)
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,linux,cloudflare" />
