@@ -9,7 +9,7 @@ and discovering how 🐧 🐧 behind the 🐧.
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=8B949E&center=true&vCenter=true&width=435&lines=Exploring+Technology;Learning+by+Building;Turning+Ideas+Into+Reality" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=8B949E&center=true&vCenter=true&width=435&lines=Exploring+repo;Learning+by+copy;Turning+Ideas+Into+404" />
 
 </div>
 
@@ -19,7 +19,7 @@ and discovering how 🐧 🐧 behind the 🐧.
 
 nope
 
-### `02` — Tech Interests
+### `02` — Tech logo's ;)
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,linux,cloudflare" />
