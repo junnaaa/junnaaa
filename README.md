@@ -1,15 +1,46 @@
-# 🐧 About Me:
-nope
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=junnaaa&theme=aura&hide_border=true&include_all_commits=false&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=junnaaa&theme=aura&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=junnaaa&theme=aura&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
+<div align="center">
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=junnaaa&limit=5&theme=dark&combine_all_yearly_contributions=true)
+# 🐧
+**Curious 🐧 Always 🐧.**
+
+I enjoy exploring 🐧, 🐧, 🐧,  
+and discovering how 🐧 🐧 behind the 🐧.
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=8B949E&center=true&vCenter=true&width=435&lines=Exploring+🐧;Learning+by+Building;Turning+Ideas+Into+🐧" />
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=junnaaa&icon=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### `01` — About Me
+
+nope
+
+### `02` — Tech Interests
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,linux,cloudflare" />
+</p>
+
+### `03` — Currently Exploring
+
+```text
+> nope
+```
+
+### `04` — Philosophy
+
+<div align="center">
+
+*"Stay 🐧. Keep 🐧. Never stop 🐧."*
+
+</div>
+
+---
+
+<div align="center">
+  <sub>Designed with 🐧 · Built with 🐧</sub>
+</div>
